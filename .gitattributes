@@ -1,0 +1,7 @@
+# These are built and run on Linux, so keep LF even in Windows checkouts.
+Makefile     text eol=lf
+*.sh         text eol=lf
+*.yml        text eol=lf
+/src/**      text eol=lf
+/tests/**    text eol=lf
+/examples/** text eol=lf
