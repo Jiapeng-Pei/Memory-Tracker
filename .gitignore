@@ -1,11 +1,17 @@
-CMakeLists.txt.user
-CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
-Makefile
-cmake_install.cmake
-install_manifest.txt
-compile_commands.json
-CTestTestfile.cmake
-_deps
+# Build output
+/build/
+*.o
+*.so
+
+# Logs written by the tracker
+mem_info.log
+handle_info.log
+
+# Qt monitor build output
+/monitor/Makefile
+/monitor/.qmake.stash
+/monitor/moc_*
+/monitor/sample
+
+# Python
+__pycache__/
